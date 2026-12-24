@@ -35,12 +35,12 @@
     }
 
     .hero {
-      background: linear-gradient(160deg, #14283E 0%, #1D3550 100%);
-      color: #FFFFFF; padding: 48px 20px 52px; text-align: center;
+      background: linear-gradient(160deg, rgba(20,40,62,0.80) 0%, rgba(29,53,80,0.72) 100%), url('hero.jpg') center/cover no-repeat, #14283E;
+      color: #FFFFFF; padding: 56px 20px 60px; text-align: center;
     }
     .badge {
-      display: inline-block; background: rgba(255,255,255,0.12); color: #F8F4EC;
-      border: 1px solid rgba(255,255,255,0.25); padding: 5px 14px; border-radius: 99px;
+      display: inline-block; background: rgba(255,255,255,0.14); color: #F8F4EC;
+      border: 1px solid rgba(255,255,255,0.28); padding: 5px 14px; border-radius: 99px;
       font-size: 0.75rem; font-weight: 500; letter-spacing: 0.4px; margin-bottom: 16px;
     }
     .hero h1 { font-size: 2rem; font-weight: 600; line-height: 1.2; max-width: 540px; margin: 0 auto 14px; }
@@ -51,8 +51,8 @@
       padding: 12px 18px; border-radius: 8px; font-weight: 700; font-size: 0.9rem;
     }
     .btn-secondary {
-      background: rgba(255,255,255,0.12); color: #FFFFFF; text-decoration: none;
-      border: 1px solid rgba(255,255,255,0.3); padding: 12px 18px; border-radius: 8px;
+      background: rgba(255,255,255,0.14); color: #FFFFFF; text-decoration: none;
+      border: 1px solid rgba(255,255,255,0.32); padding: 12px 18px; border-radius: 8px;
       font-weight: 600; font-size: 0.9rem;
     }
 
@@ -102,11 +102,14 @@
       background: #F3EFE6; color: var(--navy); font-size: 0.85rem; line-height: 1.5;
     }
 
-    .media-slot {
-      background: var(--surface); border: 1px dashed #C9C2B4; border-radius: 12px;
-      padding: 18px; text-align: center; color: var(--muted); font-size: 0.85rem;
+    .media-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      overflow: hidden;
     }
-    .media-slot strong { display: block; color: var(--navy); margin-bottom: 4px; font-size: 0.92rem; }
+    .media-card img { width: 100%; height: 220px; object-fit: cover; display: block; }
+    .media-card figcaption {
+      padding: 10px 14px; font-size: 0.78rem; color: var(--muted); border-top: 1px solid var(--border);
+    }
 
     .section { margin: 28px 0; }
     .section-title { font-size: 1.15rem; font-weight: 600; color: var(--navy); margin-bottom: 12px; }
@@ -208,11 +211,11 @@
     </section>
 
     <section class="section">
-      <div class="section-title">Practice &amp; case photography</div>
-      <div class="media-slot">
-        <strong>Authorized clinic &amp; case gallery slot</strong>
-        Placeholder removed — insert only verified Dentistry of Miami photography and approved patient results after sign-off.
-      </div>
+      <div class="section-title">Practice &amp; consultation atmosphere</div>
+      <figure class="media-card">
+        <img src="hero.jpg" alt="Warm editorial consultation lounge concept" loading="lazy" />
+        <figcaption>Concept visual only — swap for authorized Dentistry of Miami clinic and case photography upon approval.</figcaption>
+      </figure>
     </section>
 
     <section class="section">
@@ -267,7 +270,6 @@
   </nav>
 
   <script>
-    // Set to an approved webhook/form URL before launch; leave empty during unapproved preview.
     const FORM_ENDPOINT = "";
     const FALLBACK_EMAIL = "DentistryofMiami@mydentalmail.com";
 
