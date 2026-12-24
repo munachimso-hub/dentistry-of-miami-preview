@@ -35,23 +35,28 @@
     }
 
     .hero {
-      position: relative;
-      background: linear-gradient(135deg, rgba(20,40,62,0.78) 0%, rgba(20,40,62,0.62) 100%), url('hero.jpg') center/cover no-repeat, #14283E;
-      color: #FFFFFF; padding: 54px 20px 80px; text-align: center;
+      background: linear-gradient(160deg, #14283E 0%, #1D3550 100%);
+      color: #FFFFFF; padding: 48px 20px 52px; text-align: center;
     }
     .badge {
-      display: inline-block; background: rgba(255,255,255,0.14); color: #F8F4EC;
-      border: 1px solid rgba(255,255,255,0.3); padding: 5px 14px; border-radius: 99px;
+      display: inline-block; background: rgba(255,255,255,0.12); color: #F8F4EC;
+      border: 1px solid rgba(255,255,255,0.25); padding: 5px 14px; border-radius: 99px;
       font-size: 0.75rem; font-weight: 500; letter-spacing: 0.4px; margin-bottom: 16px;
     }
-    .hero h1 { font-size: 2rem; font-weight: 600; line-height: 1.22; max-width: 560px; margin: 0 auto 12px; }
-    .hero p { color: #E2E8F0; max-width: 490px; margin: 0 auto; font-size: 0.96rem; font-weight: 400; }
+    .hero h1 { font-size: 2rem; font-weight: 600; line-height: 1.2; max-width: 540px; margin: 0 auto 14px; }
+    .hero p { color: #E2E8F0; max-width: 500px; margin: 0 auto; font-size: 0.96rem; }
 
     .container { max-width: 540px; margin: 0 auto; padding: 0 18px; }
 
+    .note-strip {
+      margin: 22px 0 14px; padding: 14px 16px; background: #F3EFE6;
+      border-left: 3px solid var(--gold); border-radius: 8px;
+      font-size: 0.88rem; color: var(--navy);
+    }
+
     .card {
-      background: var(--surface); margin: -42px auto 28px; border-radius: 14px;
-      padding: 26px 22px; box-shadow: 0 10px 30px rgba(20,40,62,0.07);
+      background: var(--surface); margin: 0 auto 28px; border-radius: 14px;
+      padding: 26px 22px; box-shadow: 0 8px 24px rgba(20,40,62,0.06);
       border: 1px solid var(--border);
     }
     .card h2 { font-size: 1.22rem; font-weight: 600; color: var(--navy); margin-bottom: 4px; }
@@ -91,9 +96,7 @@
       background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
       padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;
     }
-    .step-num {
-      color: var(--gold); font-weight: 700; font-size: 0.92rem; min-width: 24px; padding-top: 2px;
-    }
+    .step-num { color: var(--gold); font-weight: 700; font-size: 0.92rem; min-width: 24px; padding-top: 2px; }
     .step strong { display: block; color: var(--navy); font-size: 0.93rem; margin-bottom: 2px; }
     .step p { font-size: 0.85rem; color: var(--muted); }
 
@@ -120,10 +123,14 @@
   <section class="hero">
     <div class="badge">Cosmetic Dentistry · Kendall, Miami</div>
     <h1>A smile that feels like you.</h1>
-    <p>Start with a considered conversation. Explore potential treatment options, typical consultation timelines, and decide what feels right for you.</p>
+    <p>Thinking about changing something in your smile? Start with a conversation. Explore your concerns, understand possible options and decide what feels right for you.</p>
   </section>
 
   <main class="container">
+    <div class="note-strip">
+      A personal plan starts with listening — no pressure to have every answer before you walk in.
+    </div>
+
     <section class="card">
       <h2>Smile Makeover Guide</h2>
       <p class="sub">Select a treatment area to view illustrative ranges and request a consultation callback.</p>
